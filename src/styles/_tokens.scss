@@ -1,0 +1,75 @@
+// ─── Design tokens — quiz studio ─────────────────────────────────────────────
+// Подключай через @use или @import в каждом компоненте
+
+// Палитра
+$bg:          #FAFAF8;
+$bg-subtle:   #f0f4f8;
+
+$card:        #ffffff;
+$card-raised: #ffffff;
+$card-light: rgba(255, 255, 255, 0.4);
+
+$text:        #0A0A0A;
+$text-2:      #4B5563;
+
+$muted:       #6B7280;
+$muted-light: rgba(107, 114, 128, 0.45);
+
+// Borders
+$border-dark:      rgba(0, 0, 0, 0.2) 1px solid;
+$border-md: rgba(255, 255, 255, 0.4) 1px solid;
+
+// Акценты
+$accent: #fb640e;
+$accent-soft: rgba(251, 100, 14, 0.2);
+
+$teal:        #4EBEC2;
+$teal-soft:   rgba(78, 190, 194, 0.12);
+$teal-mid:    rgba(78, 190, 194, 0.25);
+
+$teal-border: rgba(78, 190, 194, 0.35);
+
+// Success
+$green:       #10B981;
+$green-soft:  rgba(16, 185, 129, 0.1);
+
+// Danger
+$red:         #EF4444;
+$red-soft:    rgba(239, 68, 68, 0.08);
+
+// Контекст (синий)
+$ctx:         #3b82f6;
+$ctx-soft:    rgba(59, 130, 246, 0.10);
+$ctx-border:  rgba(59, 130, 246, 0.25);
+
+// Статусы
+$green:       #16a34a;
+$green-soft:  rgba(22, 163, 74, 0.10);
+$red:         #ef4444;
+$red-soft:    rgba(239, 68, 68, 0.08);
+
+// Радиусы
+$r-xxl: 40px;
+$r-xl:   20px;
+$r-lg:   16px;
+$r-md:   12px;
+$r-sm:   8px;
+$r-xs:   6px;
+$r-circle: 50%;
+
+// Shadows
+$shadow-sm: 0 1px 4px rgba(0,0,0,0.06);
+$shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+$shadow-lg: 0 8px 28px rgba(0,0,0,0.10);
+$shadow-card:  0 2px 12px rgba(0, 0, 0, 0.06);
+$shadow-hover: 0 4px 20px rgba(78, 190, 194, 0.14);
+
+
+// Bottom nav clearance (Telegram Mini App)
+$nav-h: 100px;
+
+// Типографика
+$font: system-ui, -apple-system, sans-serif;
+
+//Backdrop
+$bgdrop-filter: blur(10px);
